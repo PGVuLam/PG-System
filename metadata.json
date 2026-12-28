@@ -1,0 +1,6 @@
+{
+  "name": "PG System",
+  "description": "Hệ sinh thái AI cá nhân — Bản phát hành nền tảng v1.0. Danh mục kỹ thuật, phòng thí nghiệm nghiên cứu, kho tri thức cá nhân và không gian làm việc mô-đun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
